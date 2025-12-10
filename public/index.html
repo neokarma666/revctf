@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Operation Cyberintelligence Certificate - Examen oficial — CPCM</title>
+  <meta name="description" content="Operation Cyberintelligence Certificate - Examen oficial del Colegio Profesional de la Criminología de Madrid." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <style>
+    .neon {
+      text-shadow: 0 0 1px rgba(255, 255, 255, 0.1) !important;
+    }
+    .step__icon {
+      text-shadow: none !important;
+      box-shadow: 0 0 2px rgba(0,0,0,0.1) !important;
+      filter: none !important;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    @media (min-width: 1024px) {
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="nav__wrap">
+      <div class="brand">
+        <img src="assets/img/occlogo.jpg" alt="CPCM — Colegio Profesional de la Criminología de Madrid" class="brand__logo" />
+        <div class="brand__txt">
+          <span class="brand__title">Operation Cyberintelligence Certificate</span>
+          <span class="brand__sub">Examen oficial · CPCM</span>
+        </div>
+      </div>
+      <nav class="nav__links" aria-label="principal">
+        <a href="login.php" class="nav__link">Reingresar</a>
+        <a href="#flujo" class="nav__link">Flujo</a>
+        <a href="registro.php" class="btn btn--primary">Registrarme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--center" aria-label="Portada OCC">
+      <picture>
+        <source srcset="assets/img/occ4bg.jpg" media="(min-width: 1024px)">
+        <img src="assets/img/occ2bg.jpg" alt="" class="hero__bg" />
+      </picture>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container hero__content--center">
+        <h1 class="hero__title">
+          <span class="neon">Operation Cyberintelligence Certificate</span> - Examen oficial
+        </h1>
+        <p class="hero__lead hero__lead--lg">
+          Examen final compuesto por<br>
+          <span class="bullet">✅</span> <strong>100 preguntas tipo test</strong> (mínimo 70 correctas para aprobar) — <em>duración: 2 horas</em>.<br>
+          <span class="bullet">✅</span> <strong>Simulación realista de investigación</strong> en formato Capture The Flag — <em>duración: 4 horas</em>.<br>
+          <span class="bullet">✅</span> <strong>Elaboración de informe profesional</strong> de investigación — <em>duración: 2 horas</em>.
+        </p>
+        <div class="hero__cta hero__cta--center">
+          <a class="btn btn--primary btn--lg" href="registro.php">Comenzar registro</a>
+          <a class="btn btn--ghost btn--lg" href="#flujo">Ver flujo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="flujo" class="timeline container" aria-label="Flujo del examen">
+      <h2 class="section__title">Flujo del examen</h2>
+      <ol class="steps steps--xl">
+        <li class="step step--focus">
+          <div class="step__icon">🔐</div>
+          <h4>1 · Registro, acceso y validación</h4>
+          <p>Identificación y comprobaciones previas. Preparación del entorno y lectura de instrucciones.</p>
+        </li>
+        <li class="step step--focus">
+          <div class="step__icon">📝</div>
+          <h4>2 · Test (100 preguntas)</h4>
+          <p>Cuestionario con guardado automático. Tiempo total: 2 horas.</p>
+        </li>
+        <li class="step step--focus">
+          <div class="step__icon">🛡️</div>
+          <h4>3 · CTF</h4>
+          <p>Simulación realista de investigación con retos encadenados. Tiempo total: 4 horas.</p>
+        </li>
+        <li class="step step--focus">
+          <div class="step__icon">📄</div>
+          <h4>4 · Entrega de informe de inteligencia</h4>
+          <p>Elaboración de informe profesional de investigación. Tiempo total: 2 horas.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="registro" class="cta container" aria-label="Registro">
+      <div class="cta__content glass">
+        <img src="assets/img/occ.jpg" alt="" class="cta__badge" />
+        <div>
+          <h2 class="section__title">¿Dudas durante el examen?</h2>
+          <p>
+            Puedes preguntar a cualquiera de los profesores que estarán presencialmente con vosotros.
+            Recuerda que es el <strong>examen final</strong>: aplica tus propios conocimientos y criterios profesionales.
+          </p>
+        </div>
+        <a class="btn btn--primary btn--lg" href="registro.php">Registrarme</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__wrap">
+      <div class="footer__brand">
+        <img src="assets/img/occm1.jpg" alt="" class="footer__logo">
+        <div>
+          <strong>Colegio Profesional de la Criminología de Madrid</strong><br>
+          Operation Cyberintelligence Certificate
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

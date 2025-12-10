@@ -1,0 +1,119 @@
+[09-Dec-2025 23:55:39 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[09-Dec-2025 23:55:45 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[09-Dec-2025 23:56:25 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[09-Dec-2025 23:56:30 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:01:07 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:08:07 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:08:12 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:08:34 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:08:38 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:11:13 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test2.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:11:19 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:11:22 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:11:59 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:20:39 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:22:35 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:22:39 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61
+[10-Dec-2025 00:25:35 Europe/Madrid] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'respuesta' in 'SELECT' in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php:61
+Stack trace:
+#0 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(61): PDO->prepare()
+#1 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php(79): db_query()
+#2 /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/public/test.php(66): db_fetch_all()
+#3 {main}
+  thrown in /home2/colegi57/public_html/colegiocriminologosmadrid.es/lab/ctf/includes/db.php on line 61

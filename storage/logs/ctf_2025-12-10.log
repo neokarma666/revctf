@@ -1,0 +1,56 @@
+[2025-12-10 00:00:38] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:00:49] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:00:49] [ERROR] Error en registro: Ya existe un alumno registrado con este email en esta edición
+[2025-12-10 00:01:01] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:01:02] [INFO] Alumno registrado: jsanzsierra555@gmail.com (ID: 2)
+[2025-12-10 00:01:02] [INFO] Cookie de recuperación creada para alumno 2
+[2025-12-10 00:01:02] [INFO] Sesión establecida para alumno 2
+[2025-12-10 00:01:02] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:01:07] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:01:07] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:08:07] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:08:12] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:08:34] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:08:38] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:11:13] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:11:19] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:11:22] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:11:59] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:20:39] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:21:20] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:21:20] [WARNING] Intento de recuperación con token inválido o expirado
+[2025-12-10 00:21:38] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:22:29] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:22:30] [INFO] Alumno registrado: jsanzsierra333@gmail.com (ID: 3)
+[2025-12-10 00:22:30] [INFO] Cookie de recuperación creada para alumno 3
+[2025-12-10 00:22:30] [INFO] Sesión establecida para alumno 3
+[2025-12-10 00:22:30] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:22:35] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:22:35] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:22:39] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:04] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:15] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:16] [INFO] Alumno registrado: 333@gmail.com (ID: 4)
+[2025-12-10 00:25:16] [INFO] Cookie de recuperación creada para alumno 4
+[2025-12-10 00:25:16] [INFO] Sesión establecida para alumno 4
+[2025-12-10 00:25:16] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:16] [WARNING] Intento de recuperación con token inválido o expirado
+[2025-12-10 00:25:25] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:25] [INFO] Login exitoso: 333@gmail.com
+[2025-12-10 00:25:25] [INFO] Cookie de recuperación creada para alumno 4
+[2025-12-10 00:25:25] [INFO] Sesión establecida para alumno 4
+[2025-12-10 00:25:25] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:25] [INFO] Recuperación de sesión - Alumno 4 redirigido a: bienvenida.php
+[2025-12-10 00:25:26] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:35] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:25:35] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:38:44] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:39:53] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:39:53] [ERROR] Error en registro: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '53622800W-1' for key 'uk_dni_edicion'
+[2025-12-10 00:40:02] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:40:02] [ERROR] Error en registro: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '53622800W-1' for key 'uk_dni_edicion'
+[2025-12-10 00:59:40] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:59:43] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:59:49] [INFO] Conexión a base de datos establecida
+[2025-12-10 00:59:54] [INFO] Conexión a base de datos establecida
+[2025-12-10 01:00:39] [INFO] Conexión a base de datos establecida
